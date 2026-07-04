@@ -49,24 +49,6 @@ currently:
 
 ---
 
-### 🧰 Arsenal
-
-<div align="center">
-
-[![Skills](https://skillicons.dev/icons?i=azure,dotnet,cs,powershell,ts,py,bash,linux,docker,kubernetes&theme=dark&perline=5)](https://skillicons.dev)
-
-<br/>
-
-| 🛡️ Microsoft Security | 🪟 Windows & Infra | ⚙️ Automation | 🎯 Offensive |
-|:---:|:---:|:---:|:---:|
-| Defender XDR · Sentinel | Windows Server · AD | PowerShell · Runbooks | Burp Suite · nuclei |
-| Entra ID · Intune | Hyper-V · Azure | Terraform · Ansible | Nmap · Metasploit |
-| MDVM · Purview | CIS · MITRE ATT&CK | CI/CD · GitOps | Ghidra · Wireshark |
-
-</div>
-
----
-
 ### 🚀 What I'm Building
 
 <div align="center">
