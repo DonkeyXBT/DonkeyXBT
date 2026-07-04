@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:58a6ff&height=180&section=header&text=DonkeyXBT&fontColor=58a6ff&fontSize=52&fontAlignY=34&desc=Security%20Researcher%20%7C%20Breaking%20systems%20to%20defend%20them&descAlignY=54&descSize=16&descColor=c9d1d9" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1a3a5c,100:58a6ff&height=180&section=header&text=DonkeyXBT&fontColor=58a6ff&fontSize=52&fontAlignY=34&desc=Microsoft%20Security%20Engineer%20%7C%20Defense%20%26%20Detection%20%7C%20Builder%20of%20Security%20Tooling&descAlignY=54&descSize=15&descColor=c9d1d9" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=650&lines=Breaking+systems+to+defend+them.;Finding+vulns+before+attackers+do.;OWASP+Top+10+%7C+CVE+Research+%7C+Red+Team;Infrastructure+security+is+my+bread+and+butter.;Turning+coffee+into+responsible+disclosures.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=680&lines=Hardening+the+Microsoft+security+stack.;Defender+%7C+Sentinel+%7C+Entra+ID+%7C+Intune;Automating+defense+with+PowerShell+%26+IaC.;Building+the+tooling+I+wish+existed.;Breaking+systems+to+understand+how+to+defend+them.)](https://git.io/typing-svg)
 
 <br/>
 
@@ -14,55 +14,92 @@
 
 ---
 
-```bash
-┌──(donkey㉿xbt)-[~]
-└─$ whoami
+```powershell
+PS C:\> Get-Identity -User donkeyxbt
 ```
-> **Security researcher with a sysadmin backbone.** I break systems to understand how to protect them.
+> **Microsoft security engineer with a sysadmin backbone.** I live inside the Microsoft security stack —
+> hardening tenants, engineering detections, and automating the boring parts of defense so they happen by default.
 >
-> I spend most of my time in the gap between *"it works"* and *"it's secure"* — reading code the way an
-> attacker would, chaining small mistakes into real impact, and then writing the fix. Years of running
-> real infrastructure taught me exactly where defenders cut corners, because I used to be the one cutting
-> them. That operator's instinct is what makes my offensive work land.
+> Years of running real Windows and Azure infrastructure taught me exactly where defenders cut corners, because I
+> used to be the one cutting them. That operator's instinct shapes everything I build: **Defender**, **Sentinel**,
+> **Entra ID**, **Intune**, and **PowerShell** are my daily drivers, and I read code the way an attacker would
+> before writing the fix.
 >
-> When I'm not hunting bugs, I'm automating the boring parts of hardening, mentoring newcomers into the
-> field, and doing responsible disclosure the right way — quietly, and with a patch in hand.
+> Most of my time goes into **building the tooling I wish existed** — Windows security auditors, M365 hardening
+> guardians, IPAM/CMDB dashboards, CVE trackers, and AI-assisted pentesting agents. If a control can be codified,
+> I'd rather ship the script than write the runbook.
 
 ```yaml
 identity:
-  role:        "Security Researcher & Ex-Sysadmin"
+  role:        "Microsoft Security Engineer & Ex-Sysadmin"
+  ecosystem:   "Microsoft 365, Azure, Defender, Sentinel, Entra ID, Intune"
   mindset:     "Assume breach. Verify everything. Automate the rest."
-  disclosure:  "Responsible — vendor first, always."
 
 focus:
-  - vulnerability_research: "responsible disclosure, CVE hunting, root-cause analysis"
-  - web_security:           "OWASP Top 10, API abuse, auth & session flaws"
-  - infra_hardening:        "CIS benchmarks, IaC, hardening pipelines as code"
-  - container_security:     "Docker escape, K8s misconfig, supply-chain integrity"
+  - microsoft_security:   "Defender XDR, Sentinel detections, Entra ID / conditional access"
+  - windows_hardening:    "Server auditing, CIS Benchmarks, MITRE ATT&CK mapping"
+  - automation:           "PowerShell tooling, Runbooks, IaC hardening pipelines"
+  - vuln_management:      "MDVM, CVE tracking, responsible disclosure"
 
 currently:
-  - learning:  "eBPF-based runtime detection, Rust for tooling"
-  - building:  "automation that makes hardening the default, not the afterthought"
-  - open_to:   "security research collaborations & consulting"
+  - building:  "CyFenced — AI-assisted security tooling & pentesting agents"
+  - shipping:  "WinSecAudit, m365-guardian, OpenIPAM, CVE dashboards"
+  - writing:   "Perimeter — a journal on Microsoft security & defense engineering"
 ```
 
 ---
 
-### Arsenal
+### 🧰 Arsenal
 
 <div align="center">
 
-[![Skills](https://skillicons.dev/icons?i=python,go,rust,bash,c,linux,docker,kubernetes,aws,azure,ansible,terraform&theme=dark&perline=6)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=azure,dotnet,cs,powershell,ts,py,bash,linux,docker,kubernetes&theme=dark&perline=5)](https://skillicons.dev)
 
 <br/>
 
-| 🎯 Offensive | 💻 Languages | 🏗️ Infrastructure | ☁️ Cloud |
+| 🛡️ Microsoft Security | 🪟 Windows & Infra | ⚙️ Automation | 🎯 Offensive |
 |:---:|:---:|:---:|:---:|
-| Burp Suite · Metasploit | Python · Go · Rust | Linux · Docker · K8s | AWS · Azure |
-| Nmap · Wireshark | Bash · C | Ansible · Terraform | IAM · CIS Benchmarks |
-| Ghidra · nuclei | SQL · YAML | CI/CD · GitOps | Cloud Hardening |
+| Defender XDR · Sentinel | Windows Server · AD | PowerShell · Runbooks | Burp Suite · nuclei |
+| Entra ID · Intune | Hyper-V · Azure | Terraform · Ansible | Nmap · Metasploit |
+| MDVM · Purview | CIS · MITRE ATT&CK | CI/CD · GitOps | Ghidra · Wireshark |
 
 </div>
+
+---
+
+### 🚀 What I'm Building
+
+<div align="center">
+
+<a href="https://github.com/DonkeyXBT/cyfenced-agent">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DonkeyXBT&repo=cyfenced-agent&theme=dark&hide_border=true&bg_color=0d1117&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9" />
+</a>
+<a href="https://github.com/DonkeyXBT/WinSecAudit">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DonkeyXBT&repo=WinSecAudit&theme=dark&hide_border=true&bg_color=0d1117&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9" />
+</a>
+
+<a href="https://github.com/DonkeyXBT/m365-guardian">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DonkeyXBT&repo=m365-guardian&theme=dark&hide_border=true&bg_color=0d1117&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9" />
+</a>
+<a href="https://github.com/DonkeyXBT/OpenIPAM-V2">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DonkeyXBT&repo=OpenIPAM-V2&theme=dark&hide_border=true&bg_color=0d1117&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9" />
+</a>
+
+<a href="https://github.com/DonkeyXBT/vulnerability_tracker">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DonkeyXBT&repo=vulnerability_tracker&theme=dark&hide_border=true&bg_color=0d1117&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9" />
+</a>
+<a href="https://github.com/DonkeyXBT/perimeter-blog">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=DonkeyXBT&repo=perimeter-blog&theme=dark&hide_border=true&bg_color=0d1117&icon_color=58a6ff&title_color=58a6ff&text_color=c9d1d9" />
+</a>
+
+</div>
+
+> **CyFenced** — AI-assisted penetration-testing agent for automated web-app security assessment ·
+> **WinSecAudit** — Windows Server security auditing aligned to CIS Benchmarks & MITRE ATT&CK ·
+> **m365-guardian** — Microsoft 365 hardening & posture checks ·
+> **OpenIPAM** — zero-dependency IPAM & CMDB in the browser ·
+> **vulnerability_tracker** — CVE tracking & disclosure workflow ·
+> **Perimeter** — a working journal on Microsoft security & defense engineering.
 
 ---
 
@@ -91,11 +128,10 @@ currently:
 
 ### 🤝 Contact
 
-```bash
-┌──(donkey㉿xbt)-[~]
-└─$ cat contact.txt
+```powershell
+PS C:\> Get-Content contact.txt
 ```
-> Open to security research collaborations, disclosures, and consulting.
+> Open to Microsoft security engineering, detection work, and security-tooling collaborations.
 > Reach out on 𝕏 [**@0xHemar**](https://twitter.com/0xHemar) or open an issue on any of my repos.
 
 <div align="center">
