@@ -6,7 +6,6 @@
 
 <br/>
 
-[![Twitter](https://img.shields.io/badge/𝕏-%23000000.svg?style=for-the-badge&logo=X&logoColor=58a6ff)](https://twitter.com/0xHemar)
 [![Profile Views](https://komarev.com/ghpvc/?username=DonkeyXBT&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS)](https://github.com/DonkeyXBT)
 
 </div>
