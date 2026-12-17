@@ -1,86 +1,68 @@
+# Hi, I'm DonkeyXBT 👋
 
+### Cybersecurity Consultant · Security Engineering & Defensive Operations
+
+I help organizations secure their infrastructure, cloud environments, and applications — from
+assessing risk and hardening systems to building the tooling and automation that keep them that way.
+My background spans systems administration and security engineering, so I understand both how things
+are built and how they break.
+
+- 🔐 Focused on practical, defense-first security that teams can actually operate
+- 🛠️ I build security tooling and automation to make hardening repeatable
+- 📚 Always learning — detection engineering, cloud security, and secure automation
+- 🤝 Open to consulting engagements and security collaborations
+
+---
+
+## What I Do
+
+| Area | Services |
+|------|----------|
+| **Security Assessments** | Vulnerability assessments, configuration reviews, risk analysis |
+| **Infrastructure Hardening** | Windows & cloud hardening aligned to CIS Benchmarks and industry standards |
+| **Cloud Security** | Microsoft 365 & Azure posture, identity and access, conditional access |
+| **Detection & Monitoring** | Logging, alerting, and detection engineering |
+| **Automation** | Scripting and tooling to codify security controls and reduce manual work |
+| **Vulnerability Management** | CVE tracking, prioritization, and remediation workflows |
+
+---
+
+## Tech & Tools
+
+**Languages**
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat&logo=powershell&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+**Cloud & Platforms**
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat&logo=microsoftazure&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft%20365-D83B01?style=flat&logo=microsoftoffice&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Windows Server](https://img.shields.io/badge/Windows%20Server-0078D6?style=flat&logo=windows&logoColor=white)
+
+**Security & Automation**
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+---
+
+## GitHub Stats
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=600&lines=Breaking+systems+to+defend+them.;Finding+vulns+before+attackers+do.;OWASP+Top+10+%7C+CVE+Research+%7C+Red+Team;Infrastructure+security+is+my+bread+and+butter.)](https://git.io/typing-svg)
-
-<br/>
-
-[![Profile Views](https://komarev.com/ghpvc/?username=DonkeyXBT&style=for-the-badge&color=58a6ff&label=PROFILE+VIEWS)](https://github.com/DonkeyXBT)
+![Stats](https://github-readme-stats.vercel.app/api?username=DonkeyXBT&show_icons=true&theme=default&hide_border=true&count_private=true&include_all_commits=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DonkeyXBT&layout=compact&theme=default&hide_border=true&langs_count=8)
 
 </div>
 
 ---
 
-```bash
-┌──(donkey㉿xbt)-[~]
-└─$ whoami
-```
-> Security researcher with a sysadmin backbone. I break systems to understand how to protect them.
-> Real-world infra experience gives me a practical edge — I know what defenders miss because I've been one.
+## Get in Touch
 
-```yaml
-focus:
-  - vulnerability_research: "responsible disclosure, CVE hunting"
-  - web_security:           "OWASP Top 10, API abuse, auth flaws"
-  - infra_hardening:        "CIS benchmarks, automation, hardening pipelines"
-  - container_security:     "Docker escape, K8s misconfig, supply chain"
-```
+- 💼 Open to consulting, security assessments, and collaborations
+- 💬 Open an issue on any of my repositories to get in touch
 
----
-
-### Arsenal
-
-<div align="center">
-
-[![Skills](https://skillicons.dev/icons?i=python,go,rust,bash,c,linux,docker,kubernetes,aws,azure,ansible,terraform&theme=dark&perline=6)](https://skillicons.dev)
-
-</div>
-
-<br/>
-
-<div align="center">
-
-| Offensive | Languages | Infrastructure | Cloud |
-|:---------:|:---------:|:--------------:|:-----:|
-| Burp Suite · Metasploit | Python · Go · Rust | Linux · Docker · K8s | AWS |
-| Nmap · Wireshark | Bash · C | Ansible · Terraform | Azure |
-
-</div>
-
----
-
-### Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=DonkeyXBT&amp;show_icons=true&amp;theme=dark&amp;hide_border=true&amp;bg_color=0d1117&amp;icon_color=58a6ff&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;count_private=true&amp;include_all_commits=true" height="165"/>
-<img src="https://streak-stats.demolab.com/?user=DonkeyXBT&amp;theme=dark&amp;hide_border=true&amp;background=0d1117&amp;stroke=58a6ff&amp;ring=58a6ff&amp;fire=58a6ff&amp;currStreakLabel=58a6ff" height="165"/>
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DonkeyXBT&amp;layout=compact&amp;theme=dark&amp;hide_border=true&amp;bg_color=0d1117&amp;title_color=58a6ff&amp;text_color=c9d1d9&amp;langs_count=8"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DonkeyXBT&amp;bg_color=0d1117&amp;color=58a6ff&amp;line=58a6ff&amp;point=c9d1d9&amp;area=true&amp;area_color=0a1628&amp;hide_border=true" width="100%"/>
-
-<br/>
-
-![Trophies](https://github-trophies.vercel.app/?username=DonkeyXBT&theme=darkhub&no-frame=true&no-bg=true&column=7)
-
-</div>
-
----
-
-### Contact
-
-```bash
-┌──(donkey㉿xbt)-[~]
-└─$ cat contact.txt
-```
-> Open to security research collaborations and consulting.
->
-> 📧 security@yourdomain.com
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:58a6ff,100:0d1117&amp;height=100&amp;section=footer" width="100%"/>
+<sub>Thanks for stopping by.</sub>
