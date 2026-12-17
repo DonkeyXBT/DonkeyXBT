@@ -63,7 +63,6 @@ are built and how they break.
 ## Get in Touch
 
 - 💼 Open to consulting, security assessments, and collaborations
-- 🐦 [@0xHemar](https://twitter.com/0xHemar) on X
-- 💬 Or open an issue on any of my repositories
+- 💬 Open an issue on any of my repositories to get in touch
 
 <sub>Thanks for stopping by.</sub>
